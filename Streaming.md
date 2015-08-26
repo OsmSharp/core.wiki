@@ -2,7 +2,7 @@ OsmSharp uses a streaming model to handle OSM-data. The OSM-database is growing 
 
 <img src="http://osmsharp.com/sites/default/files/docs/osmsharp-streaming-model.png"/>
 
-The basic types that are use on the streaming model are:
+The basic types that are used in the streaming model are:
 
 - **OsmStreamSource**: Abstract representation of a source of an OSM data stream. There are several implementations available, the most important ones being **XmlOsmStreamSource** and **PBFOsmStreamSource** for reading OSM-XML and OSM-PBF files.
 - **OsmStreamFilter**: Abstract representation of a filter, also a source, that can be used to filter a stream.

@@ -6,6 +6,8 @@ OsmSharp is written in C# and can be used anywhere where the language is support
 
 # Documentation
 
+**WARNING: This documentation applies to v2 while the latest stable release is v1.3.5! Install the prerelease version.**
+
 1. [[Home]]
 1. [[OpenStreetMap data model]]
 1. [[Streaming]]

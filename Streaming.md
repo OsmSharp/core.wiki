@@ -34,5 +34,3 @@ using (var fileStream = File.OpenRead("path/to/file.osm.pbf"))
   var complete = filtered.ToComplete();
 }
 
-
-

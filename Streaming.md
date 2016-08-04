@@ -1,6 +1,6 @@
 OsmSharp uses a streaming model to handle OSM-data. The OSM-database is growing every day and an architecture that can handle larges amounts of data is no luxury. 
 
-<img src="http://osmsharp.com/sites/default/files/docs/osmsharp-streaming-model.png"/>
+<img src="http://www.osmsharp.com/static/osmsharp-streaming-model.png"/>
 
 The basic types that are used in the streaming model are:
 

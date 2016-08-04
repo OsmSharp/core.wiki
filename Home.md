@@ -1,14 +1,10 @@
 # Overview
 
-OsmSharp is a project that started with using [OpenStreetMap (OSM)](http://osm.org) data for some pretty awesome mapping projects. First of all there is routing but also rendering of maps and just processing geo data.
+OsmSharp is a project that started with using [OpenStreetMap (OSM)](http://osm.org) data for some pretty awesome mapping projects. You can use OsmSharp in your projects when you need to work with OSM data.
 
 OsmSharp is written in C# and can be used anywhere where the language is supported. This means almost any device or environment including iOS and Android thanks to Xamarin.
 
-This part of the project, the 'core', contains basic geometries, collection, OSM-primitives and OSM-data processing code.
-
 # Documentation
-
-Documentation is sparse at the moment. Documentation can be written on-demand. There is a repository of samples to get you started, [OsmSharp.Samples](https://github.com/OsmSharp/OsmSharp.Samples), and a small amount of documentation:
 
 1. [[Home]]
 1. **Data Processing**
@@ -17,8 +13,8 @@ Documentation is sparse at the moment. Documentation can be written on-demand. T
 
 ## Related projects
 
-OsmSharp is not just the core project alone there are some related project here on GitHub:
+OsmSharp used to do anything mapping-related: routing, data processing, rendering vector data. That's just too much for one project so we collaborate with other projects in the .NET space:
 
-* [GTFS](https://github.com/OsmSharp/GTFS): A module for reading/writing [GTFS](https://developers.google.com/transit/gtfs/). This is a preparation for the upcoming release of a public transit routing module.
-* [shape](https://github.com/OsmSharp/OsmSharp.Routing.Shape): A small module to read shapefiles for use in routing and rendering with OsmSharp.
-* [routing-api](https://github.com/OsmSharp/OsmSharp.Service.Routing): A routing-api with self-hosting or as a dependency in an existing web app.
+* [NTS](https://github.com/NetTopologySuite/NetTopologySuite): A geo-library, you can use this together with **OsmSharp.Geo** to convert OSM data to shapefile or filter out some data and convert it to GeoJSON.
+* [Itinero](https://github.com/itinero/): Itinero is a routing project for .NET. Orignally a part of OsmSharp as _OsmSharp.Routing_, now renamed **Itinero**. 
+* [Mapsui](https://github.com/pauldendulk/Mapsui): One of the better mapping UI components in the .NET space. Use this if you want to build an app using Xamarin and need a mapping component!

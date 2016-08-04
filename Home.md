@@ -14,7 +14,7 @@ OsmSharp is written in C# and can be used anywhere where the language is support
   - [Complete Streams](https://github.com/OsmSharp/core/tree/develop/samples/Sample.CompleteStream)
   - [Converting to geometries/features](https://github.com/OsmSharp/core/tree/develop/samples/Sample.GeometryStream)
 
-## Related projects
+# Related projects
 
 OsmSharp used to do anything mapping-related: routing, data processing, rendering vector data. That's just too much for one project so we collaborate with other projects in the .NET space:
 

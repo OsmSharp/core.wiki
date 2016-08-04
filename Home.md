@@ -13,6 +13,7 @@ OsmSharp is written in C# and can be used anywhere where the language is support
   - [Filtering](https://github.com/OsmSharp/core/tree/develop/samples/Sample.Filter)
   - [Complete Streams](https://github.com/OsmSharp/core/tree/develop/samples/Sample.CompleteStream)
   - [Converting to geometries/features](https://github.com/OsmSharp/core/tree/develop/samples/Sample.GeometryStream)
+  - [Filtering by polygon/bounding box](https://github.com/OsmSharp/core/tree/develop/samples/Sample.GeoFilter)
 
 # Related projects
 

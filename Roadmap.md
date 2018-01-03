@@ -27,4 +27,4 @@ Done:
 
 - **[BREAKING]** Move from floats to double for lat/lon on nodes.
 - Full _netstandard_ support.
-- Fixed GPX serialization to be culture neutral. [6c0f144](https://github.com/OsmSharp/core/commit/bb3b491e9c7f87db6aeb1c3ea8297d765b5dd1eb)
+- Fixed GPX serialization to be culture neutral and fixed GPX serialization date handling. . [6c0f144](https://github.com/OsmSharp/core/commit/bb3b491e9c7f87db6aeb1c3ea8297d765b5dd1eb), [bb3b491](https://github.com/OsmSharp/core/commit/ed70796bd8d96a52f67aeac76552242f697f2a68)

@@ -10,13 +10,7 @@ _This version is already released https://www.nuget.org/packages/OsmSharp/5.0.8_
 
 _This is an overview of what is planned, this is a mayor version change so it has breaking changes_
 
-Breaking Planned:
-
-Non-breaking planned:
-
-(this can be postponed to a minor change)
-
-- Added objects to deserialize all of the OSM-API's objects, needs checking to verify if this is complete (non-breaking todo).
+For issues related to this version, check this [milestone](https://github.com/OsmSharp/core/milestone/1)
 
 Done:
 

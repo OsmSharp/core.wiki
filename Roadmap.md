@@ -1,0 +1,30 @@
+# Roadmap
+
+This is OsmSharp's roadmap. This serves two purposes:
+
+- Shows the planned state of OsmSharp.
+- Shows when to expect stable releases.
+
+OsmSharp is a pretty basic library and has been quite stable so this roadmap isn't very impressive. Most of what OsmSharp is supposed to do is already done.
+
+## Version 5.0.8
+
+_This version is already released https://www.nuget.org/packages/OsmSharp/5.0.8_
+
+## Version 6.0 and beyond
+
+_This is an overview of what is planned, this is a mayor version change so it has breaking changes_
+
+Breaking Planned:
+
+Non-breaking planned:
+
+(this can be postponed to a minor change)
+
+- Added objects to deserialize all of the OSM-API's objects, needs checking to verify if this is complete (non-breaking todo).
+
+Done:
+
+- **[BREAKING]** Move from floats to double for lat/lon on nodes.
+- Full _netstandard_ support.
+- Fixed GPX serialization to be culture neutral. [6c0f144](https://github.com/OsmSharp/core/commit/bb3b491e9c7f87db6aeb1c3ea8297d765b5dd1eb)

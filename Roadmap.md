@@ -25,3 +25,4 @@ Done:
 - Fixed GPX serialization to be culture neutral and fixed GPX serialization date handling. [6c0f144](https://github.com/OsmSharp/core/commit/bb3b491e9c7f87db6aeb1c3ea8297d765b5dd1eb), [bb3b491](https://github.com/OsmSharp/core/commit/ed70796bd8d96a52f67aeac76552242f697f2a68)
 - Fixed missing ToSimple() methods. [#28](https://github.com/OsmSharp/core/issues/28)
 - Added the option to upload extra root attributes. [3b3e2cc](https://github.com/OsmSharp/core/commit/85e04aec486c81a1deab629165798836ff77966e)
+- Added bounds export capabilities.  [9341b61](https://github.com/OsmSharp/core/commit/7bf65dc78308e5bee4fe24edf2c950d36b041704)

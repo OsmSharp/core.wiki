@@ -1,10 +1,5 @@
 # Roadmap
 
-This is OsmSharp's roadmap. This serves two purposes:
-
-- Shows the planned state of OsmSharp.
-- Shows when to expect stable releases.
-
 OsmSharp is a pretty basic library and has been quite stable so this roadmap isn't very impressive. Most of what OsmSharp is supposed to do is already done.
 
 ## Version 5.0.8
@@ -29,3 +24,4 @@ Done:
 - Full _netstandard_ support.
 - Fixed GPX serialization to be culture neutral and fixed GPX serialization date handling. [6c0f144](https://github.com/OsmSharp/core/commit/bb3b491e9c7f87db6aeb1c3ea8297d765b5dd1eb), [bb3b491](https://github.com/OsmSharp/core/commit/ed70796bd8d96a52f67aeac76552242f697f2a68)
 - Fixed missing ToSimple() methods. [#28](https://github.com/OsmSharp/core/issues/28)
+- Added the option to upload extra root attributes. [3b3e2cc](https://github.com/OsmSharp/core/commit/85e04aec486c81a1deab629165798836ff77966e)
